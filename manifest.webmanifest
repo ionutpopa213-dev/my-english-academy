@@ -1,0 +1,16 @@
+{
+  "name": "My English Academy",
+  "short_name": "English Academy",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f5fc",
+  "theme_color": "#164e92",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
